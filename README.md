@@ -1,9 +1,3 @@
-I understand the frustration. The issue is that my code block is getting broken by the nested code blocks inside the markdown content.
-
-Here is the raw file. Copy everything below this line — it's all text, no special formatting that should break.
-
----
-
 # Windows Endpoint Monitoring and Investigation with Sysmon
 
 ## 1. Project Overview
